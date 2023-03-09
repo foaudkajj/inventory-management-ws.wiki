@@ -2,7 +2,7 @@ To create a new migration:
 
 1- Open the CMD in the project root foler, navigate to (cd migration) the migration folder.
 
-2- Run typeorm migration: `create ./currency-table -t 20221109115125 --outputJs`
+2- Run `typeorm migration: create ./currency-table -t 20221109115125 --outputJs`
 
 3- After starting the application, the created migration will be executed and if there are no errors a new row will be inserted into migration table. To re-run the migration, you can remove the inserted row from migration table.
 
